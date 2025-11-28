@@ -1,0 +1,154 @@
+/* Reset and basic styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  transition: background-color 0.5s, color 0.5s;
+}
+
+/* Theme classes */
+body.light {
+  background-color: #f0f4f8;
+  color: #333;
+}
+
+body.dark {
+  background-color: #1e1e2f;
+  color: #f0f4f8;
+}
+
+/* Container */
+form,
+.theme-toggle {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease-in-out;
+}
+
+/* Light / Dark variations */
+body.light form {
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+body.dark form {
+  background: #2c2c3e;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+/* Headings */
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* Inputs */
+input,
+select {
+  width: 100%;
+  padding: 12px 15px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 16px;
+  transition: all 0.3s;
+}
+
+body.dark input,
+body.dark select {
+  background: #3a3a4e;
+  border: 1px solid #555;
+  color: #f0f4f8;
+}
+
+input:focus,
+select:focus {
+  border-color: #4e91f9;
+  box-shadow: 0 0 10px rgba(78, 145, 249, 0.3);
+}
+
+/* Buttons */
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background: #4e91f9;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+button:hover {
+  background: #3578e5;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(78, 145, 249, 0.3);
+}
+
+/* Toggle button for login/register */
+.toggle-btn {
+  margin-top: 15px;
+  background: transparent;
+  color: #4e91f9;
+  font-weight: 500;
+}
+
+.toggle-btn:hover {
+  text-decoration: underline;
+  transform: translateY(-1px);
+}
+
+/* Theme Toggle Card */
+.theme-toggle {
+  text-align: center;
+}
+
+.theme-toggle h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.theme-toggle button {
+  width: 50%;
+  margin: 0 auto;
+  padding: 10px 0;
+  font-size: 18px;
+  border-radius: 50px;
+}
+
+/* Smooth transition for theme */
+.theme-toggle,
+form {
+  transition: all 0.5s ease-in-out;
+}
+
+/* Responsive Design */
+@media (max-width: 500px) {
+
+  form,
+  .theme-toggle {
+    width: 90%;
+    padding: 20px;
+  }
+
+  button {
+    font-size: 16px;
+  }
+
+  input,
+  select {
+    font-size: 14px;
+  }
+}
